@@ -20,9 +20,9 @@
 
 > `sudo apt-get install python3-pip`
 ### OpenVAS
-1. 
+1. Use apt-get to install OpenVAS
 
-> `sudo`
+> `sudo apt-get install openvas`
 ### OWASP ZAP
 1. wget the package from the OWASP ZAP webpage.
 
@@ -31,7 +31,12 @@
 
 > `tar svzf ZAP_2.11.1_Linux.tar.gz`
 ### Burp Scanner
-1. 
+1.  Burp Suite requires java so check to see if java is already installed on your machine.
+
+> `java -version`
+2. If not, use apt-get to install java.
+
+> `sudo apt-get install openjk
 
 > `sudo`
 ### SSLScan
@@ -43,9 +48,9 @@
 
 > `sudo apt-get install nikto`
 ### NMAP Vulners
-1. 
+1. Use apt-get to install nmap. the vulners.nse fill will automatically come with nmap.
 
-> `sudo`
+> `sudo apt-get install nmap`
 
 ## Archery Installation
 1. Once all of the prerequisite programs have been installed clone the archerysec github repository to your machine.
