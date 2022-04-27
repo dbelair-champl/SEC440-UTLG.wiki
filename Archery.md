@@ -40,9 +40,24 @@
 
 > `sudo`
 ### SSLScan
-1. 
+1. There is no sslscan package that can be installed with apt in Ubuntu 20.04 so a manual install is required.
 
-> `sudo`
+> `sudo apt-get install build-essential git zlib1g-dev libssl-dev unzip`
+2. wget a .zip file of sslscan from this github repository.
+
+> `sudo wget https://github.com/rbsec/sslscan/archive/refs/heads/master.zip`
+3. Unzip the downloaded file.
+
+> `unzip master.zip`
+4. Change to the newly unzipped sslscan directory.
+
+> `cd sslscan-master`
+5. Make sslscan static.
+
+> `make static`
+6. copy sslscan to /usr/bin.
+
+> `sudo cp sslscan /usr/bin`
 ### Nikto
 1. Use apt-get to install Nikto.
 
