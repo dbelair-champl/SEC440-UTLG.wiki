@@ -12,4 +12,4 @@ In the /etc/bind/db.rpz.local file you can list all of the domains you want bloc
 `*.example.com A 127.0.0.1`
 
 After adding your hlocked domains, saving /etc/bind/db.rpz.local and restarting the bind9 service any attempts to ping the blocked domains will get responses from the localhost instead.
-
+![](https://github.com/dbelair-champl/SEC440-UTLG/blob/main/image.png?raw=true)
