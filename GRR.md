@@ -45,4 +45,6 @@ You can run Flows on specific clients to find all sorts of information about it 
 ## Server Features
 ### Cron Jobs
 ### Hunts
+Hunts are essentially Flows that you can run on multiple clients at the same time. All of the information to search for in Hunts are the same as Flows, but you can set rules to determine which clients will be a part of the hunt based on variables like operating system or labels.
 ### Statistics
+The Statistics page lets you see everything that has been done in GRR Server like Cron Jobs and Hunts that have been approved and run. You can also view how many clients have been active and connected to GRR Server at a given time and what Flows have been run by the System or individual Users.
