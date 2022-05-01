@@ -31,7 +31,7 @@ Follow this format because all guides must be consistent.  https://github.com/et
 
       a. Services/Solutions needed:
 
-           i. Select 3 client features and 3 server features to demonstrate.
+           i. Setup GRR and select 3 client features and 3 server features to demonstrate.
 
            ii. Setup and perform scans with Archer.
 
