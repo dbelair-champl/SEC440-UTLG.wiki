@@ -15,11 +15,23 @@ There is a base docker image available which makes setup for testing out GRR inc
 
 3. Once the pull has been completed, initialize the image with docker run to begin testing with GRR.
 
-> `sudo docker run --name grr-server -e EXTERNAL_HOSTNAME=localhost -e ADMIN_PASSWORD=demo -p 0.0.0.0:8000:8000 -p 0.0.0.0:8080:8080 grrdocker/grr:latest`
+> `sudo docker run --name grr-server -e EXTERNAL_HOSTNAME="GRR Host Server IP" -e ADMIN_PASSWORD=demo -p 0.0.0.0:8000:8000 -p 0.0.0.0:8080:8080 grrdocker/grr:latest`
 
 4. Once the initialization has finished you will be able to access the GRR Server GUI from your Ubuntu Client by browsing to the ip of your GRR host server on port 8000. When you are prompted for login information use the username "admin" and the password "demo".
 
 ## GRR Client
+In order to start testing with the newly setup GRR Server, you will have to setup a GRR Client to communicate with the server.
+1. On your Ubuntu Client, after browsing to your GRR Server WebUI, go to the Binaries page under Configuration.
+
+2. Download the .deb file onto the Ubuntu Client.
+
+3. Open a terminal and install the client .deb file you just downloaded.
+
+> `cd Downloads`
+
+> `sudo dpkg -i grr_3.4_6.0_amd64.deb`
+
+4. After installation completes, ensure that the GRR Client is now communicating with the GRR Server by going back to the WebUI and hitting the search magnifying glass while leaving the Search Box blank. This will list all connected GRR Clients and you should be able to see the single GRR Client you just setup.
 
 # Testing
 ## Client Features
