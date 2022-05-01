@@ -36,10 +36,11 @@ In order to start testing with the newly setup GRR Server, you will have to setu
 # Testing
 ## Client Features
 After searching for available clients select one by clicking on it to begin using client features.
+### Host Information
+The simplest Client Feature of GRR is being able to view the host information for your client devices. This will list things like the Client's Operating System and when it was installed, Architecture, Memory Size, and interfaces.
 ### Virtual Filesystem Browsing
 GRR allows you to browse a virtual filesystem of all your clients so you can look through every directory and file on the device.
-### Client Feature 2
-### Client Feature 3
+### Flows
 ## Server Features
 ### Cron Jobs
 ### Hunts
