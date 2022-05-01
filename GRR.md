@@ -41,6 +41,7 @@ The simplest Client Feature of GRR is being able to view the host information fo
 ### Virtual Filesystem Browsing
 GRR allows you to browse a virtual filesystem of all your clients so you can look through every directory and file on the device.
 ### Flows
+You can run Flows on specific clients to find all sorts of information about it from browser histories, to file types, to active network connections and many more. Flows need to be created on the start new flows page and then they can be managed while they are running or completed on the Manage Launched Flows page where you can view the flow results.
 ## Server Features
 ### Cron Jobs
 ### Hunts
