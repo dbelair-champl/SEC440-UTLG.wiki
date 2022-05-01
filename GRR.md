@@ -35,4 +35,10 @@ In order to start testing with the newly setup GRR Server, you will have to setu
 
 # Testing
 ## Client Features
+### Virtual Filesystem Browsing
+### Client Feature 2
+### Client Feature 3
 ## Server Features
+### Server Feature 1
+### Server Feature 2
+### Server Feature 3
