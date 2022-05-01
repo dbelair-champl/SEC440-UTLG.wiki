@@ -35,10 +35,12 @@ In order to start testing with the newly setup GRR Server, you will have to setu
 
 # Testing
 ## Client Features
+After searching for available clients select one by clicking on it to begin using client features.
 ### Virtual Filesystem Browsing
+GRR allows you to browse a virtual filesystem of all your clients so you can look through every directory and file on the device.
 ### Client Feature 2
 ### Client Feature 3
 ## Server Features
-### Server Feature 1
-### Server Feature 2
-### Server Feature 3
+### Cron Jobs
+### Hunts
+### Statistics
