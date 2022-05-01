@@ -22,3 +22,5 @@ There is a base docker image available which makes setup for testing out GRR inc
 ## GRR Client
 
 # Testing
+## Client Features
+## Server Features
