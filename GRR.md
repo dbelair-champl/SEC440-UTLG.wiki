@@ -43,8 +43,9 @@ GRR allows you to browse a virtual filesystem of all your clients so you can loo
 ### Flows
 You can run Flows on specific clients to find all sorts of information about it from browser histories, to file types, to active network connections and many more. Flows need to be created on the start new flows page and then they can be managed while they are running or completed on the Manage Launched Flows page where you can view the flow results.
 ## Server Features
-### Cron Jobs
 ### Hunts
 Hunts are essentially Flows that you can run on multiple clients at the same time. All of the information to search for in Hunts are the same as Flows, but you can set rules to determine which clients will be a part of the hunt based on variables like operating system or labels.
+### Cron Jobs
+With the Crob Jobs feature you can schedule Hunts to be done in the future and setup periodic Hunts.
 ### Statistics
 The Statistics page lets you see everything that has been done in GRR Server like Cron Jobs and Hunts that have been approved and run. You can also view how many clients have been active and connected to GRR Server at a given time and what Flows have been run by the System or individual Users.
